@@ -1,13 +1,15 @@
 # MicroSD
 
+Armazena dados por SPI (Serial Peripheral Interface)
+
 ## Ligação Sugerida
 
-MOSI → GPIO 23
-MISO → GPIO 19
-SCK → GPIO 18
-CS  → GPIO 5
-VCC → 5V
-GND → GND
+- MOSI → GPIO 23
+- MISO → GPIO 19
+- SCK → GPIO 18
+- CS  → GPIO 5
+- VCC → 5V
+- GND → GND
 
 ## Cuidados
  
